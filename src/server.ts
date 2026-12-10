@@ -967,6 +967,6 @@ app.use((
   });
 });
 
-app.listen(PORT, () => {
+app.listen(Number(PORT), "0.0.0.0", () => {
   console.log(`Night Watch API running on port ${PORT}`);
 });
